@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @yemi
-- This project involved doing PI/PHI data masking on source data files 
-- 👀 I’m interested in Data OPs/Engineering/Data Science/Data fir finance
-- 🌱 I’m currently working on GCP/AWS/Azure/open-source data analytics platform
-- 💞️ I’m looking to collaborate on Cloud Data projects
+- This is my personal Github
+- 👀 I’m interested in Data OPs/Engineering/Data Science/Data fir finance/ Machine learning
+- 🌱 I’m currently working on GCP/AWS/Azure/open-source data analytics platform with Machine learning and AI implementation
+- 💞️ I’m looking to collaborate.
 - 📫 How to reach me ... please email me on awolaja@outlook.com
 
 <!---
